@@ -1,7 +1,10 @@
 ICT Class Notes - CSC101 Applications of ICT
 
 1. Cloud Computing: Using storage, software and processing power that run on someone else's servers over the internet, instead of keeping everything on your own computer.
+Everyday example: Saving phone photos to Google Drive so I can open them later on my laptop or a university lab PC.
 
 2. Database Management System (DBMS): Software that stores data in an organized way and lets users add, search, update and delete records quickly and safely.
+Everyday example: The university student portal, which keeps every student's courses and grades in a database and shows my own record when I log in.
 
 3. Cyber Security: Protecting computers, networks and data from attacks, theft and access by people who are not allowed to use them.
+Everyday example: Turning on two-step verification for my Gmail so a stolen password alone cannot get someone into my account.
