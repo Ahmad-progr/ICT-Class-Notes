@@ -1,0 +1,7 @@
+ICT Class Notes - CSC101 Applications of ICT
+
+1. Cloud Computing: Using storage, software and processing power that run on someone else's servers over the internet, instead of keeping everything on your own computer.
+
+2. Database Management System (DBMS): Software that stores data in an organized way and lets users add, search, update and delete records quickly and safely.
+
+3. Cyber Security: Protecting computers, networks and data from attacks, theft and access by people who are not allowed to use them.
